@@ -14,8 +14,8 @@ Engineering portfolio of Zhanggir Yerzhanuly. Plain HTML and CSS, served by GitH
 
 Shared files: `assets/css/site.css` (all styles), `assets/js/site.js` (tap-to-enlarge), `assets/img/` (images), `assets/img/og.jpg` (link preview).
 
-## Before going live
-Placeholders are marked with `class="todo"` and show as dashed red boxes. Find them all with:
+## Placeholders
+None are left. If you add one, mark it with `class="todo"` (it shows as a dashed red box) and remove it before pushing to `main`. Find them with:
 
 ```
 grep -rn 'class="todo"' --include=*.html .
