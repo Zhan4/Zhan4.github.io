@@ -8,7 +8,6 @@ Engineering portfolio of Zhanggir Yerzhanuly. Plain HTML and CSS, served by GitH
 | `crimson/` | Crimson (FTC Into the Deep, Bolt.m3) case study |
 | `foxslide/` | Foxslide (FTC DECODE) case study |
 | `rov/` | MATE ROV case study |
-| `research/` | Wave reducer research |
 | `community/` | Teaching, mentoring, student government, Shabyttan |
 | `about/` | Education, skills, awards, references |
 | `cv.pdf` | Your CV. Every "Download CV" button points here. **Add this file.** |
