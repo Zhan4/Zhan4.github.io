@@ -21,7 +21,7 @@ Placeholders are marked with `class="todo"` and show as dashed red boxes. Find t
 grep -rn 'class="todo"' --include=*.html .
 ```
 
-Award details still to confirm are marked `TODO(owner)` in HTML comments.
+Awards link to the official FTC results at ftc-events.firstinspires.org, so reviewers can check them.
 
 ## Adding a photo
 Put it in `assets/img/` with a descriptive name (e.g. `rov-pool-test.jpg`), at most about 1600 px on the long side, and give the `<img>` tag `alt`, `width` and `height`.
