@@ -9,6 +9,13 @@ Written 2026-12-04. It reviews the live site (`index.html`, `crimson/`, `foxslid
 4. Do the **Part 3** changes, but only those whose answers you have.
 5. Run the **Part 4** checks, rebuild `cv.pdf`, then commit and push.
 
+## Status (updated 2026-12-04)
+
+- **Q1 answered:** the spelling stays "Zhanggir". C1 needs no change.
+- **Part 2 done**, on branch `claude/dreamy-lovelace-suw4tj` (not yet on `main`): C5, C6, C7 (except the Bolt.m3 Connect 2nd place, which waits for Q4), C8 (except "pulled me into", which is asked in Q13), C13, C23. The EverSafe CV bullet kept "worked mainly on the app" rather than "built most of the app": the owner never said "most".
+- **Waiting for answers:** C24 (Q4, Q5) and all of Part 3 except C1.
+- The facts in C5 came from FIRST's 2025 annual report (109,000+ students, 81 countries, 2024–25), the FTC Competition Manual's award descriptions, FIRST's Premier Events page, and the official Edison Division results (57 teams, 6 playoff alliances).
+
 ---
 
 ## Ground rules (decisions already made: do not re-open them)

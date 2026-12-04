@@ -303,3 +303,13 @@ span.todo{display:inline;padding:.1em .4em}
 .pcard .specs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .page-hero .specs{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:700px){.page-hero .specs{grid-template-columns:1fr 1fr}}
+
+/* "What these mean" glossary for readers new to robotics competitions */
+.gloss{margin-top:var(--s4);border-bottom:1px solid var(--rule);padding-bottom:var(--s3)}
+.gloss summary{cursor:pointer;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.gloss summary:hover{color:var(--ink)}
+.gloss dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:var(--s4) var(--s5);margin:var(--s4) 0 0}
+.gloss dt{font-weight:600;margin-bottom:var(--s1)}
+.gloss dd{margin:0;font-size:.9rem;line-height:1.5;color:var(--muted)}
+.gloss dd b{color:var(--ink);font-weight:600}
+.block .gloss{margin-top:var(--s5)}
