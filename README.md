@@ -10,7 +10,7 @@ Engineering portfolio of Zhanggir Yerzhanuly. Plain HTML and CSS, served by GitH
 | `rov/` | MATE ROV case study |
 | `community/` | Teaching, mentoring, student government, Shabyttan |
 | `about/` | Education, skills, awards, references |
-| `cv.pdf` | Your CV. Every "Download CV" button points here. **Add this file.** |
+| `cv.pdf` | Your CV. Every "Download CV" button points here. Built from `_cv/cv.html`: edit that file, then run `node _cv/build.js`. GitHub Pages does not publish `_cv/`. |
 
 Shared files: `assets/css/site.css` (all styles), `assets/js/site.js` (tap-to-enlarge), `assets/img/` (images), `assets/img/og.jpg` (link preview).
 
