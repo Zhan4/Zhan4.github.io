@@ -313,3 +313,4 @@ span.todo{display:inline;padding:.1em .4em}
 .gloss dd{margin:0;font-size:.9rem;line-height:1.5;color:var(--muted)}
 .gloss dd b{color:var(--ink);font-weight:600}
 .block .gloss{margin-top:var(--s5)}
+.teach-photo{max-width:720px;margin-top:var(--s5)}

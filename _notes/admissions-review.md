@@ -9,12 +9,13 @@ Written 2026-12-04. It reviews the live site (`index.html`, `crimson/`, `foxslid
 4. Do the **Part 3** changes, but only those whose answers you have.
 5. Run the **Part 4** checks, rebuild `cv.pdf`, then commit and push.
 
-## Status (updated 2026-12-04)
+## Status (updated 2026-12-05)
 
-- **Q1 answered:** the spelling stays "Zhanggir". C1 needs no change.
-- **Part 2 done**, on branch `claude/dreamy-lovelace-suw4tj` (not yet on `main`): C5, C6, C7 (except the Bolt.m3 Connect 2nd place, which waits for Q4), C8 (except "pulled me into", which is asked in Q13), C13, C23. The EverSafe CV bullet kept "worked mainly on the app" rather than "built most of the app": the owner never said "most".
-- **Waiting for answers:** C24 (Q4, Q5) and all of Part 3 except C1.
-- The facts in C5 came from FIRST's 2025 annual report (109,000+ students, 81 countries, 2024–25), the FTC Competition Manual's award descriptions, FIRST's Premier Events page, and the official Edison Division results (57 teams, 6 playoff alliances).
+Owner's answers (2026-12-05), in short: Q1 Zhanggir. Q2 team AXIS, Ranger class (did not say which "first" claim). Q3 qualified 2026, has MATE's invitation (not public), did not go: visas arrived a day before. Q4 member of both teams; off Bolt.m3 Sep 2025–Feb 2026, rejoined in Feb 2026 to help. Q5 yes (mentored Bolt.m3 later); Sirius = #33422, NERV = #32957 (found on ftc-events). Q6 bevel gears lost ~10% of speed, belts ~5% (replaces "9%"); 0.17 s method not given. Q7 masses unknown. Q8 a Fusion shape-optimization photo of Crimson's outer side plate. Q9 drivetrain of the Worlds robot; transfer and turret now. Q10 IELTS 17 Sep (year not given), L7.5 R9.0 W6.5 S6.0; AP CSA 5; no SAT/UNT. Q11 grad June 2030; Calculus 1, Linear Algebra, Sociology and Politics. Q12 does not want olympiads shown. Q13 OK to "pulled me into"; wants to study materials ("kept me alive" kept). Q14 Almaty; transcript name = National School of Physics and Mathematics. Q15 one teaching photo; Shabyttan Drive folder. Q16 473 members; student government and coach role at NSPM. Q17 Flutter. Q18 none yet.
+
+Done on branch `claude/dreamy-lovelace-suw4tj` (not yet on `main`): Part 2, plus C1, C2 (unified on "Kazakhstan's first MATE ROV team" until the owner confirms more), C3, C4 (softened to "one of Kazakhstan's leading schools"), C9, C10, C11 (no change), C12, C14, C15 (belt numbers), C16 (shape optimization only), C17 (partly), C18 (faces of the students blurred), C19 (Shabyttan only), C20, C21, C24. Removed the Bolt.m3 Innovate Award (Jan 2026) from About, since the owner was not on the team then; did not add its 2026 Connect 2nd place.
+
+Still open: which ROV "first" claim; IELTS year; what design change the shape optimization led to; masses; how 0.17 s was measured; a second quote (C22); more evidence links (C19).
 
 ---
 
