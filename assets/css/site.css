@@ -314,3 +314,4 @@ span.todo{display:inline;padding:.1em .4em}
 .gloss dd b{color:var(--ink);font-weight:600}
 .block .gloss{margin-top:var(--s5)}
 .teach-photo{max-width:720px;margin-top:var(--s5)}
+.card img.covers{width:100%;height:auto;margin:var(--s3) 0;border:1px solid var(--rule);background:#fff}

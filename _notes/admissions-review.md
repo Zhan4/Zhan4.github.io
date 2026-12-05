@@ -15,7 +15,9 @@ Owner's answers (2026-12-05), in short: Q1 Zhanggir. Q2 team AXIS, Ranger class 
 
 Done on branch `claude/dreamy-lovelace-suw4tj` (not yet on `main`): Part 2, plus C1, C2 (unified on "Kazakhstan's first MATE ROV team" until the owner confirms more), C3, C4 (softened to "one of Kazakhstan's leading schools"), C9, C10, C11 (no change), C12, C14, C15 (belt numbers), C16 (shape optimization only), C17 (partly), C18 (faces of the students blurred), C19 (Shabyttan only), C20, C21, C24. Removed the Bolt.m3 Innovate Award (Jan 2026) from About, since the owner was not on the team then; did not add its 2026 Connect 2nd place.
 
-Still open: which ROV "first" claim; IELTS year; what design change the shape optimization led to; masses; how 0.17 s was measured; a second quote (C22); more evidence links (C19).
+Follow-up answers (2026-12-05): "Kazakhstan's first" stands (no team from Kazakhstan had registered for MATE ROV before AXIS). IELTS September 2025; show only overall and Reading 9.0. The shape optimization guided Crimson's pocketing, which cut the robot from 13.5 to 11.5 kg. Shabyttan in Tech #1 (drivetrains), #2 (intakes and transfer), #3 (lifts and extensions) are Bolt.m3 issues that credit seven members, so the site says "with my teammates"; covers are on Community, the PDFs stay on Drive.
+
+Still open: other masses (Foxslide, ROV); how 0.17 s was measured; a second quote (C22); more evidence links (CAD course, engineering portfolios, public CAD model).
 
 ---
 
