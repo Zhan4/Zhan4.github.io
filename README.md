@@ -10,7 +10,10 @@ Engineering portfolio of Zhanggir Yerzhanuly. Plain HTML and CSS, served by GitH
 | `rov/` | MATE ROV case study |
 | `community/` | Teaching, mentoring, student government, Shabyttan |
 | `about/` | Education, skills, awards, references |
-| `cv.pdf` | Your CV. Every "Download CV" button points here. Built from `_cv/cv.html`: edit that file, then run `node _cv/build.js`. GitHub Pages does not publish `_cv/`. |
+| `cv.pdf` | CV for universities. Every "Download CV" button points here. |
+| `cv-internship.pdf` | CV for companies: skills first, availability in the profile. Linked from the contact sections of Home and About. |
+
+Both CVs are built from one source, `_cv/cv.html`: elements with class `adm` appear only in `cv.pdf`, `int` only in `cv-internship.pdf`. Edit it, then run `node _cv/build.js` and check both PDFs are one page. GitHub Pages does not publish `_cv/`.
 
 `_notes/admissions-review.md` is a review of the site and CV from an admissions officer's point of view, with the changes still to make. Like `_cv/`, it is not published.
 

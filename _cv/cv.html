@@ -5,12 +5,13 @@
 <title>Zhanggir Yerzhanuly — CV</title>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-/* Source for /cv.pdf. Rebuild with: node _cv/build.js */
+/* Source for /cv.pdf (admissions) and /cv-internship.pdf. Rebuild both with: node _cv/build.js
+   .adm shows only in cv.pdf, .int only in cv-internship.pdf. */
 @page{size:A4;margin:10mm 14mm 9mm}
 :root{--ink:#15181B;--muted:#596068;--rule:#C6CBD0;--signal:#C8321C}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;color:var(--ink);font:400 8.75pt/1.31 "IBM Plex Sans",Arial,sans-serif}
+body{margin:0;color:var(--ink);font:400 9pt/1.34 "IBM Plex Sans",Arial,sans-serif}
 a{color:inherit;text-decoration:none}
 p,ul,h1,h2,h3{margin:0}
 header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.6pt solid var(--ink);padding-bottom:6pt}
@@ -29,105 +30,127 @@ ul{padding-left:10pt;margin-top:1.5pt}
 li{margin:0 0 .8pt}
 li::marker{color:var(--signal)}
 .sub{color:var(--ink)}
-.skills{display:grid;grid-template-columns:23mm 1fr;gap:1.6pt 8pt}
+.skills{display:grid;grid-template-columns:27mm 1fr;gap:1.6pt 8pt}
 .skills dt{font:500 7.4pt/1.6 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .skills dd{margin:0}
 .awards li{margin-bottom:.8pt}
 .awards b{font-weight:600}
+html:not([data-v=internship]) .int,html[data-v=internship] .adm{display:none!important}
+li a,.sub a{border-bottom:.5pt dotted var(--muted)}
 </style>
 </head>
 <body>
 <header>
 <div>
 <h1>Zhanggir <span>Yerzhanuly</span></h1>
-<p class="tag">Mechanical &amp; robotics engineering student · Almaty, Kazakhstan</p>
+<p class="tag">Robotics &amp; mechatronics engineering student · Almaty, Kazakhstan</p>
 </div>
 <div class="contact">
 <a href="mailto:zhangir202008@gmail.com">zhangir202008@gmail.com</a><br>
-<a href="https://zhan4.github.io">zhan4.github.io</a> · portfolio<br>
+<a href="https://zhan4.github.io">zhan4.github.io</a> (portfolio)<br>
 <a href="https://www.linkedin.com/in/zhanggir-yerzhanuly/">linkedin.com/in/zhanggir-yerzhanuly</a>
 </div>
 </header>
 
-<p class="profile">First-year Robotics and Mechatronics student at KBTU. Chief engineer of FTC team Bolt.m3 (2024–25), drivetrain designer for Foxslide, and co-founder of AXIS, Kazakhstan's first MATE ROV team. FTC (FIRST Tech Challenge) is an international robotics competition for ages 12–18, with 109,000+ students in 81 countries. I design light, fast robots in pocketed aluminum, and I teach other teams to build them.</p>
+<p class="profile adm">First-year Robotics and Mechatronics student at KBTU. Chief engineer of Bolt.m3 (2024–25) and drivetrain designer for Foxslide at the 2026 FIRST Championship, both in FIRST Tech Challenge (FTC), an international robotics competition with 109,000+ students. Co-founder of AXIS, Kazakhstan's first MATE ROV team. Designs light, fast robots in pocketed aluminum and teaches other teams to build them. Wants to study mechanical engineering, focusing on materials.</p>
+<p class="profile int">First-year Robotics and Mechatronics student at KBTU with hands-on CAD, CNC and assembly experience from three competition robots. Former chief engineer of FTC team Bolt.m3, drivetrain designer for Foxslide at the 2026 FIRST Championship, and co-founder of AXIS, Kazakhstan's first MATE ROV team. Seeking a mechanical or robotics engineering internship: <b>part-time during the semester, full-time Jun–Aug 2027</b>.</p>
 
+<div class="int">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>CAD &amp; analysis</dt><dd>Fusion 360 (shape optimization, stress simulation), Onshape, SolidWorks</dd>
+<dt>Manufacturing</dt><dd>CNC milling and CAM, 3D printing (FDM, SLA), aluminum part fabrication (duralumin, B95), mechanical assembly</dd>
+<dt>Programming</dt><dd>C++, Java, FTC SDK</dd>
+<dt>Languages</dt><dd>Kazakh (native), Russian (native), English (C1, IELTS 7.5)</dd>
+</dl>
+</div>
+
+<div class="adm">
 <h2>Education</h2>
 <div class="item">
-<div class="row"><h3>Kazakh-British Technical University (KBTU) <em>· Almaty</em></h3><span class="when">2026 – Jun 2030 (expected)</span></div>
-<p class="sub">Robotics and Mechatronics, first year. Coursework: Calculus 1, Linear Algebra.</p>
+<div class="row"><h3>Kazakh-British Technical University (KBTU) <em>· Almaty</em></h3><span class="when">Sep 2026 – Jun 2030 (expected)</span></div>
+<p class="sub">BSc Robotics and Mechatronics, first year. Coursework: Calculus 1, Linear Algebra.</p>
 </div>
 <div class="item">
 <div class="row"><h3>National School of Physics and Mathematics (NSPM) <em>· Almaty</em></h3><span class="when">Sep 2022 – Jun 2026</span></div>
-<p class="sub">GPA 4.91 / 5.0 in 11th grade, cumulative 4.83 / 5.0. Top grade in Algebra, Geometry, Physics, English and Computer Science. Advanced mathematics and physics courses. School Pride award twice; top 10% of the class.</p>
+<p class="sub">Specialized physics and mathematics school. GPA 4.83 / 5.0, top 10% of the class. Top grades in Algebra, Geometry, Physics, English and Computer Science.</p>
 <p class="sub">Tests: IELTS 7.5 (Reading 9.0), Sep 2025 · AP Computer Science A: 5</p>
 </div>
+</div>
 
-<h2>Engineering &amp; leadership</h2>
+<h2>Engineering experience</h2>
 <div class="item">
-<div class="row"><h3>FTC team Bolt.m3 #22801 <em>· Chief engineer &amp; technical lead</em></h3><span class="when">May 2024 – 2025 · Feb 2026</span></div>
+<div class="row"><h3>FTC team Bolt.m3 #22801 <em>· Chief engineer (2024–25)</em></h3><span class="when">May 2024 – Feb 2026</span></div>
 <ul>
-<li>Led CAD/CAM and structural assembly in Fusion 360 and Onshape, managing a team of 7 engineers.</li>
-<li>Took Crimson through three drivetrain revisions to a 2 m/s target (2.19 m/s theoretical), ending with a CNC-machined aluminum parallel-plate chassis. Pocketing placed by Fusion 360 shape optimization cut robot mass from 13.5 to 11.5 kg.</li>
-<li>Bolt.m3 became the first team from Kazakhstan at a FIRST Premier Event (a top-level international FTC event). I led the team's outreach (Connect) work. Rejoined in Feb 2026 to help before the national championship.</li>
+<li>Led a team of 7 student engineers through CAD, CAM and assembly in Fusion 360 and Onshape.</li>
+<li>Designed the CNC-machined aluminum drivetrain of <a href="https://zhan4.github.io/crimson/">Crimson</a> over three revisions. Used Fusion 360 shape optimization to place pocketing, cutting robot mass from 13.5 to 11.5 kg.</li>
+<li>Led outreach for the first team from Kazakhstan to reach a FIRST Premier Event (2025).</li>
 </ul>
 </div>
 <div class="item">
-<div class="row"><h3>FTC team Foxslide #29029 <em>· Drivetrain CAD, handbook &amp; mentor</em></h3><span class="when">Mar 2025 – present</span></div>
+<div class="row"><h3>FTC team Foxslide #29029 <em>· Drivetrain designer &amp; CAD mentor</em></h3><span class="when">Mar 2025 – present</span></div>
 <ul>
-<li>Designed the drivetrain of the robot that went to the FIRST Championship, and worked on its CAD through five versions in one season. The team cut 3-ball transfer time from 0.8 s to 0.17 s; belts on every stage cut speed loss from about 10% to 5%.</li>
-<li>Wrote the engineering handbook and mentored this young team from Astana on CAD. In 2026–27: mentoring, and modeling the transfer and turret.</li>
+<li>Designed the drivetrain of <a href="https://zhan4.github.io/foxslide/">Foxslide's robot</a>, which reached the 2026 FIRST Championship playoffs, and worked on its CAD through five versions in one season.</li>
+<li>CAD mentor from Mar 2025, team member from Feb 2026. Wrote the team's engineering handbook; mentoring its 2026–27 season.</li>
 </ul>
 </div>
 <div class="item">
-<div class="row"><h3>AXIS, MATE ROV team (Ranger class) <em>· Co-founder &amp; systems architect</em></h3><span class="when">Mar 2025 – present</span></div>
+<div class="row"><h3>AXIS, MATE ROV team <em>· Co-founder &amp; systems architect</em></h3><span class="when">Mar 2025 – present</span></div>
 <ul>
-<li>Co-founded Kazakhstan's first MATE ROV team. Built the entire 8-thruster ROV by hand, did about 20% of its CAD, and designed the new version alone.</li>
-<li>Integrated the frame, eight thrusters, electronics enclosure (hydrostatically tested) and claw into one system.</li>
-</ul>
-</div>
-<div class="item">
-<div class="row"><h3>EverSafe <em>· Social project, team of 4</em></h3><span class="when">Feb 2025</span></div>
-<ul>
-<li>Worked mainly on the app (Flutter), and helped with the bracelet, for a safety system that protects women from harassment and violence.</li>
-</ul>
-</div>
-<div class="item">
-<div class="row"><h3>Student Government, Science &amp; Technology Division <em>· Lead</em></h3><span class="when">Sep 2025 – May 2026</span></div>
-<ul>
-<li>Organized hackathons and exhibitions for 150+ students, and arranged industry mentorship for student innovation projects.</li>
+<li>Co-founded Kazakhstan's first team in MATE ROV, an international underwater robotics competition. Qualified for the 2026 World Championship.</li>
+<li>Built the 8-thruster competition <a href="https://zhan4.github.io/rov/">ROV</a> by hand, integrating frame, thrusters, sealed electronics enclosure and claw. Designed the new version alone.</li>
 </ul>
 </div>
 
-<h2>Teaching &amp; community</h2>
+<h2>Leadership &amp; teaching</h2>
 <div class="item">
-<div class="row"><h3>FIRST KZ Engineers <em>· Founder &amp; community manager</em></h3><span class="when">Jan 2025 – present</span></div>
+<div class="row"><h3>FIRST KZ Engineers <em>· Founder</em></h3><span class="when">Jan 2025 – present</span></div>
 <ul>
-<li>Founded a Telegram network and knowledge base for students on FIRST teams across Kazakhstan: 470+ members, courses and CAD guides.</li>
+<li>Founded a Telegram network and knowledge base for FIRST students across Kazakhstan: 470+ members, courses and CAD guides.</li>
 </ul>
 </div>
 <div class="item">
-<div class="row"><h3>Robotics coaching <em>· Lead coach at NSPM &amp; FTC student mentor</em></h3><span class="when">Jun 2025 – Aug 2026</span></div>
+<div class="row"><h3>Robotics coaching <em>· Lead coach at NSPM &amp; FTC mentor</em></h3><span class="when">Jun 2025 – Aug 2026</span></div>
 <ul>
-<li>Mentored four FTC teams (Foxslide, Bolt.m3, Sirius, NERV): Foxslide reached the FIRST Championship playoffs, Sirius the İstanbul Premier Event, and a NERV student I mentored was a FIRST Leadership Award (Dean's List) Finalist.</li>
-<li>Built a 6-week CAD course and taught it to 30+ students. Co-wrote three issues (60 pages, in Kazakh) of <a href="https://drive.google.com/drive/folders/1MmlvRbn8FUQhRwiXa08WNyIjHemnotMH"><i>Shabyttan in Tech</i></a>, Bolt.m3's guide to building an FTC robot.</li>
+<li>Mentored four FTC teams, including a FIRST Championship playoff team and a Premier Event team.</li>
+<li>Built a 6-week CAD course and taught it to 30+ students. Co-wrote <a href="https://drive.google.com/drive/folders/1MmlvRbn8FUQhRwiXa08WNyIjHemnotMH"><i>Shabyttan in Tech</i></a>, a 60-page guide in Kazakh to building an FTC robot.</li>
 </ul>
+</div>
+<div class="item">
+<div class="row"><h3>NSPM Student Government <em>· Lead, Science &amp; Technology Division</em></h3><span class="when">Sep 2025 – May 2026</span></div>
+<ul>
+<li>Organized hackathons and exhibitions for 150+ students and arranged industry mentorship for student projects.</li>
+</ul>
+</div>
+
+<div class="int">
+<h2>Education</h2>
+<div class="item">
+<div class="row"><h3>Kazakh-British Technical University (KBTU) <em>· Almaty</em></h3><span class="when">Sep 2026 – Jun 2030 (expected)</span></div>
+<p class="sub">BSc Robotics and Mechatronics, first year.</p>
+</div>
+<div class="item">
+<div class="row"><h3>National School of Physics and Mathematics (NSPM) <em>· Almaty</em></h3><span class="when">Sep 2022 – Jun 2026</span></div>
+<p class="sub">Specialized physics and mathematics school. GPA 4.83 / 5.0, top 10% of the class.</p>
+</div>
 </div>
 
 <h2>Awards</h2>
 <ul class="awards">
-<li><b>Playoffs</b>, 2026 FIRST Championship (FTC world finals), Edison Division: one of 6 playoff alliances out of 57 teams (Foxslide)</li>
-<li><b>Connect Award</b> (outreach), FIRST New England Premier Event (Bolt.m3), 2025</li>
-<li><b>Connect Award</b> (outreach), Kazakhstan Central Asia Championship (Bolt.m3), 2025</li>
-<li><b>Qualified</b> for the 2026 MATE ROV World Championship (international student underwater robotics), Ranger class, with AXIS; visas arrived too late to compete</li>
-<li><b>1st place</b> and 200,000 KZT, Jastar Forum Social Projects Competition, Nazarbayev University (EverSafe), 2025</li>
+<li><b>Playoffs</b>, 2026 FIRST Championship (FTC world finals): one of 6 playoff alliances out of 57 teams in the division (Foxslide)</li>
+<li><b>Qualified</b> for the 2026 MATE ROV World Championship (AXIS); did not attend because of a visa delay</li>
+<li><b>Connect Award</b> ×2 (outreach), 2025: FIRST New England Premier Event and Kazakhstan national championship (Bolt.m3)</li>
+<li><b>1st place</b> and 200,000 KZT, Jastar Forum Social Projects Competition, Nazarbayev University, 2025 (team of 4)</li>
 </ul>
 
+<div class="adm">
 <h2>Skills</h2>
 <dl class="skills">
-<dt>CAD</dt><dd>Fusion 360 (including shape optimization and stress simulation), Onshape, SolidWorks</dd>
-<dt>Manufacturing</dt><dd>CNC milling and CAM, 3D printing (FDM, SLA), duraluminum fabrication, mechanical assembly</dd>
-<dt>Programming</dt><dd>C++, Java, Flutter, FTC SDK, ROS 1</dd>
-<dt>Languages</dt><dd>Kazakh (native), Russian (native), English (IELTS 7.5, C1)</dd>
+<dt>CAD &amp; analysis</dt><dd>Fusion 360 (shape optimization, stress simulation), Onshape, SolidWorks</dd>
+<dt>Manufacturing</dt><dd>CNC milling and CAM, 3D printing (FDM, SLA), aluminum part fabrication (duralumin, B95), mechanical assembly</dd>
+<dt>Programming</dt><dd>C++, Java, FTC SDK</dd>
+<dt>Languages</dt><dd>Kazakh (native), Russian (native), English (C1, IELTS 7.5)</dd>
 </dl>
+</div>
 </body>
 </html>
