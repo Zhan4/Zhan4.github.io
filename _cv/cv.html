@@ -11,27 +11,27 @@
 :root{--ink:#15181B;--muted:#596068;--rule:#C6CBD0;--signal:#C8321C}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;color:var(--ink);font:400 9.3pt/1.38 "IBM Plex Sans",Arial,sans-serif}
+body{margin:0;color:var(--ink);font:400 10.3pt/1.4 "IBM Plex Sans",Arial,sans-serif}
 a{color:inherit;text-decoration:none}
 p,ul,h1,h2,h3{margin:0}
 header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.6pt solid var(--ink);padding-bottom:6pt}
-h1{font:850 25pt/.9 Archivo,"Arial Narrow",sans-serif;font-stretch:72%;text-transform:uppercase;letter-spacing:-.005em}
+h1{font:850 29pt/.9 Archivo,"Arial Narrow",sans-serif;font-stretch:72%;text-transform:uppercase;letter-spacing:-.005em}
 h1 span{color:var(--signal)}
-.tag{font:500 7.6pt/1.4 "IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:5pt}
-.contact{text-align:right;font:400 8.3pt/1.55 "IBM Plex Mono",monospace;color:var(--ink)}
-.profile{margin:6pt 0 0;font-size:9pt;line-height:1.4}
-h2{font:800 11pt/1 Archivo,"Arial Narrow",sans-serif;font-stretch:76%;text-transform:uppercase;letter-spacing:.01em;color:var(--signal);border-bottom:.6pt solid var(--rule);padding-bottom:2.5pt;margin:7pt 0 3.5pt}
-.item{margin:0 0 3.2pt;break-inside:avoid}
+.tag{white-space:nowrap;font:500 8.5pt/1.4 "IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:5pt}
+.contact{white-space:nowrap;text-align:right;font:400 9pt/1.55 "IBM Plex Mono",monospace;color:var(--ink)}
+.profile{margin:8pt 0 0}
+h2{font:800 13pt/1 Archivo,"Arial Narrow",sans-serif;font-stretch:76%;text-transform:uppercase;letter-spacing:.01em;color:var(--signal);border-bottom:.6pt solid var(--rule);padding-bottom:3pt;margin:11pt 0 5pt}
+.item{margin:0 0 5pt;break-inside:avoid}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
-h3{font:600 9.3pt/1.3 "IBM Plex Sans",sans-serif}
+h3{font:600 10.3pt/1.35 "IBM Plex Sans",sans-serif}
 h3 em{font-style:normal;font-weight:400;color:var(--muted)}
-.when{font:400 7.8pt/1.3 "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap}
-ul{padding-left:10pt;margin-top:1.5pt}
-li{margin:0 0 .8pt}
+.when{font:400 8.8pt/1.35 "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap}
+ul{padding-left:11pt;margin-top:2pt}
+li{margin:0 0 1.2pt}
 li::marker{color:var(--signal)}
 .sub{color:var(--ink)}
-.skills{display:grid;grid-template-columns:27mm 1fr;gap:1.6pt 8pt}
-.skills dt{font:500 7.4pt/1.6 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.skills{display:grid;grid-template-columns:32mm 1fr;gap:2.5pt 8pt}
+.skills dt{font:500 8.4pt/1.7 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .skills dd{margin:0}
 .awards li{margin-bottom:.8pt}
 .awards b{font-weight:600}
@@ -43,7 +43,7 @@ li a,.sub a{border-bottom:.5pt dotted var(--muted)}
 <header>
 <div>
 <h1>Zhanggir <span>Yerzhanuly</span></h1>
-<p class="tag">Robotics &amp; mechatronics engineering student · Almaty, Kazakhstan</p>
+<p class="tag">Robotics &amp; mechatronics student · Almaty, Kazakhstan</p>
 </div>
 <div class="contact">
 <a href="mailto:zhangir202008@gmail.com">zhangir202008@gmail.com</a><br>
@@ -82,7 +82,7 @@ li a,.sub a{border-bottom:.5pt dotted var(--muted)}
 <div class="row"><h3>FTC team Bolt.m3 #22801 <em>· Chief engineer (2024–25)</em></h3><span class="when">May 2024 – Feb 2026</span></div>
 <ul>
 <li>Led 7 student engineers through CAD, CAM and assembly (Fusion 360, Onshape).</li>
-<li>Designed the CNC-machined aluminum drivetrain of <a href="https://zhan4.github.io/crimson/">Crimson</a>; shape optimization cut robot mass from 13.5 to 11.5 kg.</li>
+<li>Designed <a href="https://zhan4.github.io/crimson/">Crimson</a>'s CNC-machined aluminum drivetrain; shape optimization cut mass from 13.5 to 11.5&nbsp;kg.</li>
 <li>First team from Kazakhstan to reach a FIRST Premier Event (2025); led the team's outreach.</li>
 </ul>
 </div>
@@ -96,7 +96,7 @@ li a,.sub a{border-bottom:.5pt dotted var(--muted)}
 <div class="item">
 <div class="row"><h3>AXIS, MATE ROV team <em>· Co-founder &amp; systems architect</em></h3><span class="when">Mar 2025 – present</span></div>
 <ul>
-<li>Co-founded Kazakhstan's first MATE ROV (underwater robotics) team; qualified for the 2026 World Championship.</li>
+<li>Co-founded Kazakhstan's first MATE ROV (underwater robotics) team; qualified for the 2026 Worlds.</li>
 <li>Built and integrated the 8-thruster <a href="https://zhan4.github.io/rov/">ROV</a>; designed the new version alone.</li>
 </ul>
 </div>
